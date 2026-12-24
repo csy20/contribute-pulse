@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T19:53:45.473Z",
+  "generatedAt": "2026-12-24T08:38:32.029Z",
   "nextUpdateHint": "02:00 and 14:00 UTC",
   "source": "github-actions",
   "repoCount": 400,
-  "issueCount": 1569,
+  "issueCount": 1547,
   "filters": {
     "minStars": 80,
     "maxStarsDefault": 80000,
