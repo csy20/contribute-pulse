@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:09:41.834Z",
+  "generatedAt": "2026-12-30T09:14:35.763Z",
   "categories": [
     {
       "slug": "ai-ml",
@@ -9,7 +9,7 @@
     {
       "slug": "data",
       "name": "Data / Analytics",
-      "count": 62
+      "count": 58
     },
     {
       "slug": "web",
@@ -19,22 +19,22 @@
     {
       "slug": "backend",
       "name": "Backend / APIs",
-      "count": 72
+      "count": 66
     },
     {
       "slug": "mobile",
       "name": "Mobile",
-      "count": 52
+      "count": 46
     },
     {
       "slug": "devops",
       "name": "DevOps / Cloud / Infra",
-      "count": 77
+      "count": 80
     },
     {
       "slug": "systems",
       "name": "Systems / OS / Embedded",
-      "count": 67
+      "count": 70
     },
     {
       "slug": "languages",
@@ -44,22 +44,22 @@
     {
       "slug": "developer-tools",
       "name": "Developer Tools / CLIs / Editors",
-      "count": 72
+      "count": 77
     },
     {
       "slug": "security",
       "name": "Security",
-      "count": 54
+      "count": 55
     },
     {
       "slug": "gamedev",
       "name": "Game Development",
-      "count": 26
+      "count": 23
     },
     {
       "slug": "design",
       "name": "Design / UI kits",
-      "count": 25
+      "count": 29
     },
     {
       "slug": "docs",
@@ -69,7 +69,7 @@
     {
       "slug": "social-good",
       "name": "Civic / Social impact",
-      "count": 12
+      "count": 10
     },
     {
       "slug": "other",
